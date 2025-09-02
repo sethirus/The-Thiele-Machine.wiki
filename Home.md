@@ -8,7 +8,7 @@ Imagine a computer that doesn't just crunch numbers blindly but "sees" the geome
 At its core, it's not just software—it's a falsifiable physical hypothesis positing that computation has a measurable geometric cost. Classical machines, blinded to these geometries, compensate with brute-force time, while a true Thiele Machine would pay only in minimal description length (MDL), measured in μ-bits.
 
 History
-The Thiele Machine emerged from explorations in "categorical rendering," initially prototyped in Python before evolving into a full-fledged executable thesis. Sethirus, the creator, open-sourced the project on GitHub in a bold move, stating simply: "no one has convinced me not to." It began as an attempt to model computation geometrically, leading to empirical experiments that highlight the "blindness" of traditional models like the Turing Machine.[github.com](https://github.com/sethirus/The-Thiele-Machine)
+The Thiele Machine emerged from explorations in "categorical rendering," initially prototyped in Python before evolving into a full-fledged executable thesis. Devon Thiele (Sethirus), the creator, open-sourced the project on GitHub in a bold move, stating simply: "no one has convinced me not to." It began as an attempt to model computation geometrically, leading to empirical experiments that highlight the "blindness" of traditional models like the Turing Machine.[github.com](https://github.com/sethirus/The-Thiele-Machine)
 
 Technical Details
 Formally defined as a tuple $ T = (S, \Pi, A, R, L) $, where:
