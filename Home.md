@@ -4,7 +4,7 @@ The Thiele Machine is an open-source, formally verified computational model that
 
 Overview:
 
-Imagine a computer that doesn't just crunch numbers blindly but "sees" the geometric patterns in problems, slashing through complexity with surgical precision. That's the essence of the Thiele Machine: a hypothetical device that dynamically partitions computational states into modules, ensuring every step is backed by verifiable proofs. Unlike the Turing Machine's linear, order-dependent approach, the Thiele Machine operates holistically, exploiting inherent structures to achieve efficiency that's theoretically infinite in savings for "sighted" computations.[github.com](https://github.com/sethirus/The-Thiele-Machine)
+Imagine a computer that doesn't just crunch numbers blindly but "sees" the geometric patterns in problems, slashing through complexity with surgical precision. That's the essence of the Thiele Machine: a hypothetical device that dynamically partitions computational states into modules, ensuring every step is backed by verifiable proofs. Unlike the Turing Machine's linear, order-dependent approach, the Thiele Machine operates holistically, exploiting inherent structures to achieve efficiency that's theoretically infinite in savings for "sighted" computations. [github.com](https://github.com/sethirus/The-Thiele-Machine)
 At its core, it's not just software—it's a falsifiable physical hypothesis positing that computation has a measurable geometric cost. Classical machines, blinded to these geometries, compensate with brute-force time, while a true Thiele Machine would pay only in minimal description length (MDL), measured in μ-bits.
 
 History:
