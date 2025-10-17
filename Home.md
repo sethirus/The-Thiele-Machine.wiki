@@ -2,7 +2,8 @@ Welcome to the The-Thiele-Machine wiki!
 
 The Thiele Machine is an open-source, formally verified computational model that extends Turing Machines with partition-native logic, enabling exponential speedups on structured problems like cryptanalysis and neural networks. It uses certificate-driven computation and μ-bit cost tracking, with proofs in Coq. [Cite: Thiele, D. (2025). Zenodo. [https://urldefense.com/v3/__https://doi.org/10.5281/zenodo.17316437__;!!JJ-tOIoKdBzLSfV5jA!u5VWToDXlHhS_Lsply0bLmyHjfjj0_GqeZek358OF0lxIAbbTJv3V3EPcGJePQrJzqK1CP1PQbNI1eIK1a8i8FFIL00$](https://urldefense.com/v3/__https:/doi.org/10.5281/zenodo.17316437__;!!JJ-tOIoKdBzLSfV5jA!u5VWToDXlHhS_Lsply0bLmyHjfjj0_GqeZek358OF0lxIAbbTJv3V3EPcGJePQrJzqK1CP1PQbNI1eIK1a8i8FFIL00$) ]
 
-Overview
+Overview:
+
 Imagine a computer that doesn't just crunch numbers blindly but "sees" the geometric patterns in problems, slashing through complexity with surgical precision. That's the essence of the Thiele Machine: a hypothetical device that dynamically partitions computational states into modules, ensuring every step is backed by verifiable proofs. Unlike the Turing Machine's linear, order-dependent approach, the Thiele Machine operates holistically, exploiting inherent structures to achieve efficiency that's theoretically infinite in savings for "sighted" computations.[github.com](https://github.com/sethirus/The-Thiele-Machine)
 At its core, it's not just software—it's a falsifiable physical hypothesis positing that computation has a measurable geometric cost. Classical machines, blinded to these geometries, compensate with brute-force time, while a true Thiele Machine would pay only in minimal description length (MDL), measured in μ-bits.
 
@@ -13,10 +14,12 @@ Key Features
 - **Applications**: RSA factoring, Thiele-native neural networks (CatNet), secure kernel (Project Cerberus).
 - **Formal Verification**: Coq proofs ensure correctness and subsumption of Turing Machines.
 
-History
+History:
+
 The Thiele Machine emerged from explorations in "categorical rendering," initially prototyped in Python before evolving into a full-fledged executable thesis. Devon Thiele (Sethirus), the creator, open-sourced the project on GitHub in a bold move, stating simply: "no one has convinced me not to." It began as an attempt to model computation geometrically, leading to empirical experiments that highlight the "blindness" of traditional models like the Turing Machine.[github.com](https://github.com/sethirus/The-Thiele-Machine)
 
-Technical Details
+Technical Details:
+
 Formally defined as a tuple $ T = (S, \Pi, A, R, L) $, where:
 
 S: The vast state space of all possible computations.
