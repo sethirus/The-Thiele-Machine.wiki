@@ -16,9 +16,13 @@ Technical Details:
 Formally defined as a tuple $ T = (S, \Pi, A, R, L) $, where:
 
 S: The vast state space of all possible computations.
+
 Π: Admissible partitions that break down S into insightful modules.
+
 A: Governing axioms for module behavior.
+
 R: A transition relation that updates states and partitions dynamically.
+
 L: A logic engine (like Z3) for consistency checks.
 
 Key Features:
