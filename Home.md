@@ -1,70 +1,46 @@
-Welcome to the The-Thiele-Machine wiki!
+**The Thiele Machine - Wiki Home**
+Repository: [github.com/sethirus/The-Thiele-Machine](https://urldefense.com/v3/__https:/github.com/sethirus/The-Thiele-Machine__;!!JJ-tOIoKdBzLSfV5jA!vI89Nsx_Pg5rjZevz1mdyRYyCE8uLaBHkb6DW2Yuk7CExWGNcmpCbfXQJ_iDT0FzsUsbqIBgivdJbkrm4BgsnwodJS8$)
+Author: Devon Thiele (sethirus)
+License: Apache 2.0
+DOI: [https://doi.org/10.5281/zenodo.17316437](https://urldefense.com/v3/__https:/doi.org/10.5281/zenodo.17316437__;!!JJ-tOIoKdBzLSfV5jA!vI89Nsx_Pg5rjZevz1mdyRYyCE8uLaBHkb6DW2Yuk7CExWGNcmpCbfXQJ_iDT0FzsUsbqIBgivdJbkrm4BgsNesu1xc$)
+Current as of: November 2025
 
-The Thiele Machine is an open-source, formally verified computational model that extends Turing Machines with partition-native logic, enabling exponential speedups on structured problems like cryptanalysis and neural networks. It uses certificate-driven computation and μ-bit cost tracking, with proofs in Coq. [Cite: Thiele, D. (2025). Zenodo. [https://urldefense.com/v3/__https://doi.org/10.5281/zenodo.17316437__;!!JJ-tOIoKdBzLSfV5jA!u5VWToDXlHhS_Lsply0bLmyHjfjj0_GqeZek358OF0lxIAbbTJv3V3EPcGJePQrJzqK1CP1PQbNI1eIK1a8i8FFIL00$](https://urldefense.com/v3/__https:/doi.org/10.5281/zenodo.17316437__;!!JJ-tOIoKdBzLSfV5jA!u5VWToDXlHhS_Lsply0bLmyHjfjj0_GqeZek358OF0lxIAbbTJv3V3EPcGJePQrJzqK1CP1PQbNI1eIK1a8i8FFIL00$) ]
+**What is the Thiele Machine?**
+The Thiele Machine is a proposed universal model of computation that strictly extends the Turing Machine by introducing partition logic, certificate-driven execution, and a physically motivated cost currency called μ-bits (pronounced “moo-bits”).
+The core claim is that many hard problems have hidden modular (geometric) structure that classical machines are architecturally blind to. A machine that can dynamically perceive and exploit partitions can achieve exponential performance advantages while paying a quantifiable information-theoretic price (“sight costs μ-bits”).
+The repository is not ordinary software — it is a self-verifying scientific artifact that contains:
+•  Formal Coq proofs (mostly axiom-free)
+•  Empirical experiments with cryptographic receipts
+•  A complete Python reference VM (thielecpu/)
+•  Verilog hardware implementations
+•  Self-hosting bootstrap from receipts only
+•  Falsifiability dashboards that CI enforces
 
-Overview:
+**Core Thesis in One Sentence**
+Classical (Turing) machines pay for the discovery of hidden structure with time; Thiele machines pay with information (μ-bits) — creating an exponential gap on structured problems while remaining strictly more powerful.
 
-Imagine a computer that doesn't just crunch numbers blindly but "sees" the geometric patterns in problems, slashing through complexity with surgical precision. That's the essence of the Thiele Machine: a device that dynamically partitions computational states into modules, ensuring every step is backed by verifiable proofs. Unlike the Turing Machine's linear, order-dependent approach, the Thiele Machine operates holistically, exploiting inherent structures to achieve efficiency that's theoretically infinite in savings for "sighted" computations. [github.com](https://github.com/sethirus/The-Thiele-Machine).
-
-At its core, it's not just software—it's a falsifiable physical hypothesis positing that computation has a measurable geometric cost. Classical machines, blinded to these geometries, compensate with brute-force time, while a true Thiele Machine would pay only in minimal description length (MDL), measured in μ-bits.
-
-History:
-
-The Thiele Machine emerged from explorations in "categorical rendering," initially prototyped in Python before evolving into a full-fledged executable thesis. Devon Thiele (Sethirus), the creator, open-sourced the project on GitHub in a bold move, stating simply: "no one has convinced me not to." It began as an attempt to model computation geometrically, leading to empirical experiments that highlight the "blindness" of traditional models like the Turing Machine.[github.com](https://github.com/sethirus/The-Thiele-Machine)
-
-Technical Details:
-
-Formally defined as a tuple $ T = (S, \Pi, A, R, L) $, where:
-
-S: The vast state space of all possible computations.
-
-Π: Admissible partitions that break down S into insightful modules.
-
-A: Governing axioms for module behavior.
-
-R: A transition relation that updates states and partitions dynamically.
-
-L: A logic engine (like Z3) for consistency checks.
-
-Key Features:
-
-- **Partition Logic**: Dynamically splits problems into independent modules.
-- **Certificate-Driven**: Every step is backed by a verifiable proof.
-- **μ-bit Accounting**: Quantifies discovery cost using Minimum Description Length.
-- **Applications**: RSA factoring, Thiele-native neural networks (CatNet), secure kernel (Project Cerberus).
-- **Formal Verification**: Coq proofs ensure correctness and subsumption of Turing Machines.
-
-Partition Logic: Allows dynamic decomposition, turning complex problems into manageable, modular pieces.
-Certificate-Driven Computation: Every operation requires a machine-checkable proof, stored as SMT2 files with cryptographic hashes for verification.
-Law of No Unpaid Sight Debt (NUSD): A principle asserting that discovering hidden structures incurs a quantifiable cost—finite for "sighted" machines, potentially infinite for blind ones.
-μ-bits and MDL: Atomic units of discovery cost, derived empirically from Minimum Description Length, linking information theory directly to computational efficiency.
-
-The project includes Python simulations like attempt.py for brute-force discovery measurements and Coq formalizations proving its universality, including a self-auditing kernel called Project Cerberus.github.com
-
-Features and Experiments:
-
-Thrilling empirical tests use hard instances like Tseitin formulas to showcase the "cost separation" between blind and sighted models. Results? Classical solvers grind through exponential time, while partition-aware approaches breeze through with low μ-bit costs. Tools like measure_cost_separation.py generate plots and verifiable receipts, turning abstract theory into tangible data.
-Additional highlights:
-
-Coq Proofs: 
-
-Formal verifications of the Thiele Machine's superiority, including its containment of Turing Machines.
-Project Cerberus: A minimal kernel that audits itself meta-logically, promising unbreakable security by design.
-
-Philosophical Implications:
-
-This isn't just code—it's a paradigm shift. By framing computation as a physical process with geometric debts, the Thiele Machine invites us to rethink everything from bug-finding to AI ethics. Critics are challenged head-on: focus on the data, not the delivery. This is the key to unlocking hyper-efficient computing. The open-source repo invites you to dive in and decide. [github.com](https://github.com/sethirus/The-Thiele-Machine)
-
-Quick Start:
-
-```bash
-git clone [https://urldefense.com/v3/__https://github.com/sethirus/The-Thiele-Machine.git__;!!JJ-tOIoKdBzLSfV5jA!u5VWToDXlHhS_Lsply0bLmyHjfjj0_GqeZek358OF0lxIAbbTJv3V3EPcGJePQrJzqK1CP1PQbNI1eIK1a8iPLUgm0M$](https://urldefense.com/v3/__https:/github.com/sethirus/The-Thiele-Machine.git__;!!JJ-tOIoKdBzLSfV5jA!u5VWToDXlHhS_Lsply0bLmyHjfjj0_GqeZek358OF0lxIAbbTJv3V3EPcGJePQrJzqK1CP1PQbNI1eIK1a8iPLUgm0M$)
+**Quick Start (Verification in < 5 minutes)**
+git clone [https://github.com/sethirus/The-Thiele-Machine.git](https://urldefense.com/v3/__https:/github.com/sethirus/The-Thiele-Machine.git__;!!JJ-tOIoKdBzLSfV5jA!vI89Nsx_Pg5rjZevz1mdyRYyCE8uLaBHkb6DW2Yuk7CExWGNcmpCbfXQJ_iDT0FzsUsbqIBgivdJbkrm4Bgs_pEdlWw$)
 cd The-Thiele-Machine
-python -m venv .venv
-source .venv/bin/activate  # or .venv\Scripts\Activate.ps1 on Windows pip install -e .
+
+# 1. Verify the self-hosting kernel from receipts only
+python3 verifier/replay.py bootstrap_receipts && sha256sum thiele_min.py
+# Expected: 77cd06bbb84ed8ccc4fd2949c555a8ba553d56629c88338435db65ce4d079135  thiele_min.py
+
+# 2. Run the canonical Bell thesis demonstration
 python3 demonstrate_isomorphism.py
 
-See Also:  
-Turing Machine
-Universal Computation
-Information Theory
+# 3. Re-run the core separation experiment (small)
+python run_partition_experiments.py --problem tseitin --partitions 6 8 10 12 14 --seed-grid 0 1 2 --repeat 3 --emit-receipts
+
+**Citation**
+@software{thiele_machine_2025,
+  author = {Thiele, Devon},
+  title = {The Thiele Machine},
+  year = {2025},
+  doi = {10.5281/zenodo.17316437},
+  url = {[https://github.com/sethirus/The-Thiele-Machine](https://urldefense.com/v3/__https:/github.com/sethirus/The-Thiele-Machine__;!!JJ-tOIoKdBzLSfV5jA!vI89Nsx_Pg5rjZevz1mdyRYyCE8uLaBHkb6DW2Yuk7CExWGNcmpCbfXQJ_iDT0FzsUsbqIBgivdJbkrm4BgsnwodJS8$)}
+}
+
+_Welcome to the Thiele paradigm._
+This is not another software library — it is a falsifiable proposal for a new universal model of computation with measurable physical consequences. Pull requests, replication attempts, and counterexamples are all enthusiastically welcomed.
