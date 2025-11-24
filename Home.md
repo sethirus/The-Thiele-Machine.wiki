@@ -6,6 +6,7 @@ DOI: [https://doi.org/10.5281/zenodo.17316437](https://urldefense.com/v3/__https
 Current as of: November 2025
 
 **What is the Thiele Machine?**
+
 The Thiele Machine is a proposed universal model of computation that strictly extends the Turing Machine by introducing partition logic, certificate-driven execution, and a physically motivated cost currency called μ-bits (pronounced “moo-bits”).
 The core claim is that many hard problems have hidden modular (geometric) structure that classical machines are architecturally blind to. A machine that can dynamically perceive and exploit partitions can achieve exponential performance advantages while paying a quantifiable information-theoretic price (“sight costs μ-bits”).
 The repository is not ordinary software — it is a self-verifying scientific artifact that contains:
